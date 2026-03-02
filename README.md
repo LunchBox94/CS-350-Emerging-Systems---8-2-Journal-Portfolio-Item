@@ -2,7 +2,7 @@
 Embedded systems projects using Raspberry Pi, GPIO, I2C sensors, state machines, and hardware-software integration. Includes Morse code LED controller and Smart Thermostat final project.
 
 # Selected Artifacts
-- Milestone Three: Morse Code LED State Machine
+- Milestone Three: Input With Buttons Lab
 - Final Project: Smart Thermostat Embedded System
 
 
